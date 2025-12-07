@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pointer - Luminos</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/pointer.css">
+  <link rel="stylesheet" href="css/common_mobile.css">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+  <!--navbar-->
+<nav class="navbar navbar-expand-lg shadow-sm">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="home.html">LUMINOS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="notes.html">Notes</a></li>
+        <li class="nav-item"><a class="nav-link active" href="timetable.html">Timetable</a></li>
+        <li class="nav-item"><a class="nav-link" href="pointer.html">Pointer</a></li>
+      </ul>
+      <!-- Login button -->
+      <a href="index.html" class="login-btn">Login</a>
+    </div>
+  </div>
+</nav>
+
+  <!--dashboard-->
+  <div class="container mt-4 mb-5">
+    <div class="row d-flex flex-column flex-lg-row">
+      <h1 class="class-pointer">THIS IS YOUR POINTER</h1>
+
+      <!--kiri punya -->
+      <div class="col-lg-4 d-flex flex-column order-1 order-lg-1">
+
+        <!-- Profile Card -->
+        <div class="card shadow-sm profile-card mb-4">
+          <img src="img/moka.jpg" class="profile-img mt-3" alt="Student Photo">
+          <div class="card-body text-center">
+            <h5 class="card-title">Sakai Moka</h5>
+            <p class="card-text mb-1">Student ID: 2025107039</p>
+            <p class="card-text text-muted">Information Systems Management</p>
+          </div>
+        </div>
+
+        <!--pointer summary-->
+        <div class="card summary-card shadow-sm mb-4 text-center">
+          <div class="card-header fw-bold">GPA & CGPA Summary</div>
+          <div class="card-body">
+            <p class="mb-1"><strong>Current GPA:</strong> 3.80</p>
+            <p class="mb-1"><strong>Current CGPA:</strong> 3.67</p>
+            <hr>
+            <p class="text-muted small mb-1"><strong>Past GPA (Sem 1 → 3)</strong></p>
+            <p class="small">3.40 → 3.55 → 3.60</p>
+            <p class="text-muted small mb-1"><strong>Past CGPA (Sem 1 → 3)</strong></p>
+            <p class="small">3.40 → 3.48 → 3.52</p>
+          </div>
+        </div>
+      </div>
+
+      <!--kanan punya-->
+      <div class="col-lg-8 d-flex flex-column order-2 order-lg-2">
+
+        <!-- Filter Card -->
+        <div class="card shadow-sm mb-3 filter-card">
+          <div class="card-body d-flex justify-content-between align-items-center">
+            <h6 class="m-0 fw-bold">Select Semester View</h6>
+            <select id="semesterSelect" class="form-select w-auto">
+              <option value="all">All Semesters</option>
+              <option value="1-2">Sem 1 - 2</option>
+              <option value="3-4">Sem 3 - 4</option>
+              <option value="latest">Latest Semester</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Chart Card -->
+        <div class="card shadow-sm chart-card mb-4">
+          <div class="card-header fw-bold">GPA & CGPA Progress</div>
+          <div class="card-body">
+            <canvas id="pointerChart" height="150"></canvas>
+          </div>
+        </div>
+
+        <!-- Semester Breakdown -->
+        <div class="card shadow-sm breakdown-card mb-4">
+          <div class="card-header fw-bold">Semester Breakdown</div>
+          <div class="card-body p-0">
+            <table class="table mb-0 table-striped">
+              <thead>
+                <tr>
+                  <th>Semester</th>
+                  <th>GPA</th>
+                  <th>CGPA</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Sem 1</td><td>3.40</td><td>3.40</td></tr>
+                <tr><td>Sem 2</td><td>3.55</td><td>3.48</td></tr>
+                <tr><td>Sem 3</td><td>3.60</td><td>3.52</td></tr>
+                <tr><td>Sem 4</td><td>3.80</td><td>3.67</td></tr>
+                <tr><td>Sem 5</td><td class="text-secondary">—</td><td class="text-secondary">Upcoming Semester</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!--java-->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="java/pointer.js"></script>
+</body>
+
+</html>
+

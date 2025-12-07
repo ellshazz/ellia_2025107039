@@ -1,0 +1,100 @@
+:root{
+  --base-font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --base-font-size: 16px;
+  --base-line-height: 1.45;
+  --container-max-width: 1100px;
+  --navbar-padding-vertical: 0.5rem;
+  --navbar-padding-horizontal: 1rem;
+}
+
+/* Base font / spacing */
+html, body {
+  font-family: var(--base-font-family);
+  font-size: var(--base-font-size);
+  line-height: var(--base-line-height);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #111;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Make images responsive by default */
+img, video, iframe {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Containers */
+.container, .main-container {
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+/* Headings spacing */
+h1, h2, h3, h4, h5, h6 {
+  margin-top: 0.85em;
+  margin-bottom: 0.45em;
+  line-height: 1.15;
+  font-weight: 600;
+}
+
+/* Paragraphs */
+p {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+/* Forms / inputs full width on small screens */
+input[type="text"], input[type="email"], textarea, select {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Navbar spacing standardization (won't change colors) */
+.navbar, .navbar-default, nav {
+  padding-top: var(--navbar-padding-vertical);
+  padding-bottom: var(--navbar-padding-vertical);
+  padding-left: var(--navbar-padding-horizontal);
+  padding-right: var(--navbar-padding-horizontal);
+}
+
+/* Navbar links sizing */
+.navbar a, nav a, .nav-link {
+  font-size: 0.95rem;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+/* Utility: stack elements on small screens */
+@media (max-width: 768px) {
+  .row, .flex-row {
+    display: block;
+  }
+  .col, [class*="col-"] {
+    width: 100% !important;
+    display: block;
+  }
+  .navbar a, nav a, .nav-link {
+    display: inline-block;
+    padding: 0.5rem 0.25rem;
+  }
+  .container, .main-container {
+    padding-left: 0.8rem;
+    padding-right: 0.8rem;
+  }
+}
+
+/* Small tweaks for code/pre blocks */
+pre, code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", monospace;
+  font-size: 0.9rem;
+}
+
+/* Do not override .btn colors or backgrounds - keep original button styles */

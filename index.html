@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <!--This is the password-->
+    <!--Username: admin-->
+    <!--Password: admin123-->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMINOS</title>
+
+    <!-- Bootstrap icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/common_mobile.css">
+</head>
+
+<body>
+    <!--login-->
+    <div class="wrapper">
+        <form id="loginForm">
+            <h1>LOG IN</h1>
+
+            <!--andai kata ada error-->
+            <p id="errorMsg" class="error-msg"></p>
+
+            <!--ni bootstrap tutup buka mata tgk password-->
+            <div class="input-box">
+                <input id="username" type="text" placeholder="Username" required>
+                <i class="bi bi-person"></i>
+            </div>
+
+            <div class="input-box">
+                <input id="password" type="password" placeholder="Password" required>
+                <i class="bi bi-eye-slash" id="togglePassword"></i>
+            </div>
+            <!--kalau lupa pass-->
+            <div class="remember-forgot">
+                <label>
+                    <input type="checkbox" id="rememberMe"> Remember me
+                </label>
+                <a href="register.html">Register account</a>
+            </div>
+
+            <button type="submit" class="btn">Login</button>
+        </form>
+    </div>
+
+    <!--java-->
+    <script src="java/index.js"></script>
+</body>
+
+</html>

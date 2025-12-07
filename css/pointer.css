@@ -1,0 +1,197 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: url('../img/homebg.jpg') no-repeat center/cover;
+  background-size: cover;
+  transition: 0.3s ease-in-out;
+}
+
+.section-title { font-weight: 600; }
+
+/*navbar*/
+.navbar {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(6px);
+  padding: 1rem 2rem;
+  position: relative;
+  z-index: 9999;
+}
+
+.navbar .navbar-brand {
+  font-size: 1.5rem;
+  color: #000;
+}
+
+.navbar .nav-link {
+  color: #000;
+  font-size: 1rem;
+}
+
+.navbar .nav-link:hover {
+  color: #ffcc9d;
+}
+
+/* Login button */
+.navbar .login-btn {
+  margin-left: auto;
+  background: #55370991;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.navbar .login-btn:hover {
+  background: #ffcc9d;
+}
+
+@media (max-width: 991px) {
+  .navbar .login-btn {
+    margin-left: 0;
+    margin-top: 10px;
+    width: 100%;
+    text-align: center;
+  }
+}
+
+.class-pointer {
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    background: linear-gradient(90deg, #f8607a, #16aaff);
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-stroke: 2px #2a1a1f;
+    text-shadow: 4px 4px 0 rgba(42, 26, 31, 0.35);
+}
+
+/* Profile card*/
+.profile-card {
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 15px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ccc;
+  margin-top: 10px;
+}
+
+
+.focus-profile-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+@media(min-width: 992px) {
+  .focus-profile-wrapper {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 25px;
+  }
+}
+
+/* Summary Card */
+.summary-card {
+  border-radius: 12px;
+  background: #ffcdcd;
+  margin-bottom: 20px;
+}
+
+.summary-card .card-header {
+  background: #b72c2c;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Filter Card */
+.filter-card {
+  border-radius: 12px;
+  background: #2c64b7;
+  color: #ffffff;
+}
+
+/* Chart Card */
+.chart-card {
+  border-radius: 15px;
+}
+
+.chart-card .card-header {
+  font-weight: 600;
+}
+
+.chart-card canvas {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Breakdown Card */
+.breakdown-card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.breakdown-card .card-header {
+  background: #552CB7;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.breakdown-card table {
+  background: #e184f8;
+}
+
+.breakdown-card table th,
+.breakdown-card table td {
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* Responsive adjustments */
+
+@media (max-width: 991px) {
+    .navbar .login-btn {
+        margin-left: 0;
+        margin-top: 10px;
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+  .profile-img {
+    width: 95px;
+    height: 95px;
+  }
+
+  .chart-card canvas {
+    padding: 12px;
+  }
+
+  .navbar {
+    padding: 0.5rem 0.8rem;
+  }
+}
+

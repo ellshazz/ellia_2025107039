@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+
+    <!--bootstrap-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!--css-->
+    <link rel="stylesheet" href="css/register.css">
+    <link rel="stylesheet" href="css/common_mobile.css">
+</head>
+
+<body>
+    <div class="wrapper">
+        <form id="registerForm">
+            <h1>Register Luminos</h1>
+
+            <p id="errorMsg" class="error-msg"></p>
+
+            <div class="input-box">
+                <input id="username" type="text" placeholder="Username" required>
+                <i class="bi bi-person"></i>
+            </div>
+
+            <div class="input-box">
+                <input id="email" type="email" placeholder="Email" required>
+                <i class="bi bi-envelope"></i>
+            </div>
+
+            <div class="input-box">
+                <input id="password" type="password" placeholder="Password" required>
+                <i class="bi bi-eye-slash togglePassword"></i>
+            </div>
+
+            <div class="input-box">
+                <input id="confirmPassword" type="password" placeholder="Confirm Password" required>
+                <i class="bi bi-eye-slash togglePassword"></i>
+            </div>
+
+            <button type="submit" class="btn">Register</button>
+
+            <div class="register-link">
+                <p>Already have an account? <a href="index.html">Login</a></p>
+            </div>
+        </form>
+    </div>
+
+    <!--java-->
+    <script src="java/register.js"></script>
+</body>
+
+</html>
